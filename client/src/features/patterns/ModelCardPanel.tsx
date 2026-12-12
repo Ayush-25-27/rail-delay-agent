@@ -7,17 +7,17 @@ export function ModelCardPanel({ card }: { card: ModelCard }) {
   return (
     <div className="space-y-4">
       <div className="grid grid-cols-3 gap-3">
-        <div>
-          <p className="text-[11px] uppercase tracking-wide text-zinc-500">Model MAE</p>
-          <p className="text-2xl font-semibold text-zinc-900">{card.mae_model.toFixed(1)} min</p>
+        <div className="rounded-2xl bg-[#F4F8FF] p-3 ring-1 ring-[#E1ECFD]">
+          <p className="text-[11px] font-bold uppercase tracking-wide text-[#5A76A5]">Model MAE</p>
+          <p className="mt-0.5 text-2xl font-extrabold text-[#0B3B8C]">{card.mae_model.toFixed(1)} min</p>
         </div>
-        <div>
-          <p className="text-[11px] uppercase tracking-wide text-zinc-500">Persistence</p>
-          <p className="text-2xl font-semibold text-zinc-400">{card.mae_persistence.toFixed(1)} min</p>
+        <div className="rounded-2xl bg-[#F4F8FF] p-3 ring-1 ring-[#E1ECFD]">
+          <p className="text-[11px] font-bold uppercase tracking-wide text-[#5A76A5]">Persistence</p>
+          <p className="mt-0.5 text-2xl font-bold text-[#7A94BD]">{card.mae_persistence.toFixed(1)} min</p>
         </div>
-        <div>
-          <p className="text-[11px] uppercase tracking-wide text-zinc-500">p90 coverage</p>
-          <p className="text-2xl font-semibold text-zinc-900">{(card.p90_coverage * 100).toFixed(0)}%</p>
+        <div className="rounded-2xl bg-[#F4F8FF] p-3 ring-1 ring-[#E1ECFD]">
+          <p className="text-[11px] font-bold uppercase tracking-wide text-[#5A76A5]">p90 coverage</p>
+          <p className="mt-0.5 text-2xl font-extrabold text-[#1D63DC]">{(card.p90_coverage * 100).toFixed(0)}%</p>
         </div>
       </div>
       <p className="text-xs text-zinc-600">
@@ -31,12 +31,12 @@ export function ModelCardPanel({ card }: { card: ModelCard }) {
             <span className="text-zinc-600">{h.bucket}</span>
             <span className="space-y-0.5">
               <span className="flex items-center gap-2">
-                <span className="h-2 rounded-sm bg-indigo-500" style={{ width: `${(h.mae_model / max) * 100}%` }} />
-                <span className="tabular-nums text-zinc-700">{h.mae_model.toFixed(1)}</span>
+                <span className="h-2 rounded-full bg-[#1D63DC]" style={{ width: `${(h.mae_model / max) * 100}%` }} />
+                <span className="font-semibold tabular-nums text-[#0B3B8C]">{h.mae_model.toFixed(1)}</span>
               </span>
               <span className="flex items-center gap-2">
-                <span className="h-2 rounded-sm bg-zinc-300" style={{ width: `${(h.mae_persistence / max) * 100}%` }} />
-                <span className="tabular-nums text-zinc-400">{h.mae_persistence.toFixed(1)}</span>
+                <span className="h-2 rounded-full bg-[#C8DAFA]" style={{ width: `${(h.mae_persistence / max) * 100}%` }} />
+                <span className="tabular-nums text-[#7A94BD]">{h.mae_persistence.toFixed(1)}</span>
               </span>
             </span>
           </li>

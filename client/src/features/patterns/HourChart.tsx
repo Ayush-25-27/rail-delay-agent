@@ -40,7 +40,7 @@ export function HourChart({ report, station }: { report: SeasonalityReport; stat
                 width={slot * 0.7}
                 height={Math.max(1, y1 - y0)}
                 rx={2}
-                className={inWindow.has(c.hour) ? "fill-red-500" : "fill-zinc-400"}
+                className={inWindow.has(c.hour) ? "fill-red-500" : "fill-[#60A5FA]"}
               />
               <text x={x + slot * 0.35} y={y0 - 4} textAnchor="middle" className="fill-zinc-600 text-[10px]">
                 {c.added_mean.toFixed(0)}

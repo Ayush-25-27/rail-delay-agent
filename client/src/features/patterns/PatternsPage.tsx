@@ -39,14 +39,16 @@ export function PatternsPage() {
   const key = months.join(",");
   return (
     <div className="space-y-5">
-      <div className="flex flex-wrap items-center gap-2">
+      <div className="flex flex-wrap items-center gap-2 rounded-3xl border border-[#D4E3FC] bg-white/90 px-4 py-3 shadow-[0_8px_24px_rgba(11,59,140,0.05)] backdrop-blur-sm">
         {PRESETS.map((preset) => (
           <button
             key={preset.label}
             type="button"
             onClick={() => setMonths(preset.months)}
-            className={`rounded-full border px-3 py-1 text-xs font-medium ${
-              preset.months.join(",") === key ? "border-zinc-900 bg-zinc-900 text-white" : "border-zinc-300 bg-white text-zinc-700 hover:bg-zinc-100"
+            className={`rounded-full border px-3.5 py-1.5 text-xs font-bold transition-all ${
+              preset.months.join(",") === key
+                ? "border-[#0B3B8C] bg-[#0B3B8C] text-white shadow-sm"
+                : "border-[#CFE0FC] bg-[#F4F8FF] text-[#0B3B8C] hover:bg-[#E6F0FF]"
             }`}
           >
             {preset.label}
@@ -65,7 +67,7 @@ export function PatternsPage() {
             </option>
           ))}
         </select>
-        <span className="text-xs text-zinc-500">Map and ranking: {monthList(months)}</span>
+        <span className="ml-auto text-xs font-semibold text-[#4C6A99]">Map and ranking: {monthList(months)}</span>
       </div>
 
       <div className="grid items-start gap-5 xl:grid-cols-[minmax(0,1.05fr)_minmax(0,1fr)]">

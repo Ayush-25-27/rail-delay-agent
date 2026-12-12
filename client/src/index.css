@@ -1,7 +1,12 @@
 @import "tailwindcss";
 
 @theme {
-  --font-sans: "Inter", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-sans: "Plus Jakarta Sans", "Inter", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --color-navy-950: #062256;
+  --color-navy-900: #0b3b8c;
+  --color-navy-800: #114aa8;
+  --color-sky-brand: #2589f6;
+  --color-sky-brand-dark: #166fe0;
 }
 
 html,
@@ -11,5 +16,38 @@ body,
 }
 
 body {
-  @apply bg-zinc-50 text-zinc-900 antialiased;
+  color: #0f2547;
+  background-color: #eaf2ff;
+  background-image:
+    radial-gradient(circle at 12% 18%, rgba(37, 137, 246, 0.14) 0%, transparent 42%),
+    radial-gradient(circle at 88% 82%, rgba(11, 59, 140, 0.11) 0%, transparent 45%),
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='600' height='600' viewBox='0 0 600 600'%3E%3Cg fill='none' stroke='%239ec2f7' stroke-opacity='0.28' stroke-width='1.2'%3E%3Cpath d='M-50 80 C 120 20, 260 150, 420 90 C 520 55, 580 95, 650 70'/%3E%3Cpath d='M-50 150 C 100 95, 250 220, 430 165 C 530 135, 590 175, 650 150'/%3E%3Cpath d='M-50 230 C 130 170, 270 295, 440 240 C 540 205, 595 250, 650 225'/%3E%3Cpath d='M-50 315 C 115 265, 255 375, 425 320 C 525 285, 585 330, 650 305'/%3E%3Cpath d='M-50 400 C 125 345, 265 460, 435 405 C 535 370, 590 415, 650 390'/%3E%3Cpath d='M-50 485 C 110 435, 260 545, 430 490 C 530 455, 585 495, 650 475'/%3E%3Cpath d='M-50 565 C 130 515, 275 620, 445 570 C 545 535, 595 575, 650 555'/%3E%3C/g%3E%3C/svg%3E");
+  background-attachment: fixed;
+  @apply antialiased;
+}
+
+/* Boarding-pass style perforated divider with side semicircular cutouts */
+.ticket-divider {
+  position: relative;
+  border-top: 1.5px dashed #cbdcf7;
+}
+
+.ticket-divider::before,
+.ticket-divider::after {
+  content: "";
+  position: absolute;
+  top: -11px;
+  width: 20px;
+  height: 20px;
+  border-radius: 9999px;
+  background-color: #f3f7ff;
+  border: 1px solid #d5e4fc;
+}
+
+.ticket-divider::before {
+  left: -26px;
+}
+
+.ticket-divider::after {
+  right: -26px;
 }

@@ -8,6 +8,8 @@ It is a complete starter project: a FastAPI backend with separate ingestion, ana
 
 ![Pipeline: live feed and history, statistics, chatbot that cites facts](docs/pipeline.svg)
 
+![Home: Track your Train Delay hero card, popular queries, and live train board](docs/hero.png)
+
 ![The chat: a Hinglish question, the live status card with the p50-p90 forecast, and the history badge](docs/screenshot.png)
 
 ![Delay patterns: route map of added delay, and the added vs inherited ranking](docs/patterns.png)
