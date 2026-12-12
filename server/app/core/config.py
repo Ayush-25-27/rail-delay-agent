@@ -61,7 +61,7 @@ class Settings(BaseSettings):
     running_status_api_url: str | None = None
     running_status_api_key: SecretStr | None = None
     running_status_timeout: float = 10.0
-    http_user_agent: str = "rail-delay-agent/0.1 (+https://github.com/aditya699/rail-delay-agent)"
+    http_user_agent: str = "rail-delay-agent/0.1 (+https://github.com/Ayush-25-27/rail-delay-agent)"
 
     # --- Data-driven config --------------------------------------------------
     config_dir: Path = SERVER_DIR / "app" / "config"
